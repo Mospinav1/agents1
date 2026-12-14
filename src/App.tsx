@@ -32,6 +32,22 @@ export default function App() {
       <header>
         <h1>🏃 Stride Coach</h1>
       </header>
+      <nav aria-label="Main">
+        {(
+          [
+            ['home', '📊', 'Home'],
+            ['log', '➕', 'Log run'],
+            ['plan', '📅', 'Next week'],
+            ['history', '📖', 'History'],
+            ['settings', '⚙️', 'Settings'],
+          ] as [Tab, string, string][]
+        ).map(([t, icon, label]) => (
+          <button key={t} className={tab === t ? 'active' : ''} aria-current={tab === t ? 'page' : undefined} onClick={() => setTab(t)}>
+            <span aria-hidden>{icon}</span>
+            {label}
+          </button>
+        ))}
+      </nav>
       <main>
         {tab === 'home' && <Home data={data} dist={dist} go={setTab} />}
         {tab === 'log' && (
@@ -51,22 +67,6 @@ export default function App() {
         )}
         {tab === 'settings' && <Settings data={data} setData={setData} />}
       </main>
-      <nav aria-label="Main">
-        {(
-          [
-            ['home', '📊', 'Home'],
-            ['log', '➕', 'Log run'],
-            ['plan', '📅', 'Next week'],
-            ['history', '📖', 'History'],
-            ['settings', '⚙️', 'Settings'],
-          ] as [Tab, string, string][]
-        ).map(([t, icon, label]) => (
-          <button key={t} className={tab === t ? 'active' : ''} aria-current={tab === t ? 'page' : undefined} onClick={() => setTab(t)}>
-            <span aria-hidden>{icon}</span>
-            {label}
-          </button>
-        ))}
-      </nav>
     </div>
   );
 }
