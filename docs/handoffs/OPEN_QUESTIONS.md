@@ -15,5 +15,13 @@ revise any of them later.
    This keeps health data off any server, makes export and delete trivial, and allows a pure
    static deploy on Netlify. Cloud sync and accounts (Supabase) are deferred to a later phase.
 
+### Raised by Atlas (spec), building with the defaults shown
+6. Streaks count weeks or days? Default: **weeks with at least one run**.
+7. Backup import replaces or merges? Default: **replace, after confirmation**.
+8. Mid-week signup gets a plan for the rest of the week? Default: **no; plan starts next Monday**.
+9. OK that data is lost if browser site data is cleared (we request persistent storage, warn, and offer export)? Default: **yes**.
+10. Show the acute:chronic ratio in the UI? Default: **no**.
+11. Let runners adjust the spike thresholds? Default: **no**.
+
 ## Between agents
-_(none yet)_
+- Atlas → Marlowe: the spec references R-SPIKE-01..03, R-PLAN-01..10, R-SAFE-01..03 without having seen COACHING_RULES.md. **COACHING_RULES.md IDs win**; the spec's table will be reconciled. The spec needs Marlowe to define: the red-flag symptom list, a starter plan for little or no history, how many weeks of history the weekly progression check needs, and how long beginners go without hard sessions.
