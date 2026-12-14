@@ -23,5 +23,15 @@ revise any of them later.
 10. Show the acute:chronic ratio in the UI? Default: **no**.
 11. Let runners adjust the spike thresholds? Default: **no**.
 
+### Raised by Marlowe (COACHING_RULES.md §15)
+12. Races the runner enters are exempt from the plan self-check (a marathon is always a "spike") and shown as info only. OK?
+13. Should miles users get plans rounded to 0.5 mi instead of 0.5 km?
+14. Add a "symptoms" checkbox (chest pain, dizziness…) to the log form to trigger the escalation message?
+
+## Status (conductor)
+- v1 is live but was built from RESEARCH.md before COACHING_RULES.md existed. **The coach gate has NOT passed.** v1.1 work: Cadence aligns the engine with COACHING_RULES.md and turns its 17 worked examples into tests, then Sentinel runs QA and Marlowe reviews.
+- Atlas must update the spec's rule-ID table to match COACHING_RULES.md (e.g. missed sessions = R-PLAN-12).
+- Keystone: data-model additions Marlowe requested (recent_race_date, Run.created_at, PlanWeek.planned_volume_m, optional declared_longest_run_m / declared_weekly_m / declared_on).
+
 ## Between agents
 - Atlas → Marlowe: the spec references R-SPIKE-01..03, R-PLAN-01..10, R-SAFE-01..03 without having seen COACHING_RULES.md. **COACHING_RULES.md IDs win**; the spec's table will be reconciled. The spec needs Marlowe to define: the red-flag symptom list, a starter plan for little or no history, how many weeks of history the weekly progression check needs, and how long beginners go without hard sessions.
