@@ -932,18 +932,20 @@ run 11-22, 10000). Then run **12-14, 6000**. Plan `as_of` = 12-20, W = 12-21. Pr
 - Detector on 12-10: **warning R-PAIN-01** (score 5, location left shin).
 - Pain level: the trigger 12-10 is in [11-30, 12-13] and not cleared (only one pain-free run after it) →
   **level B**.
-- V_base(12-14): weeks 11-16, 11-30, 12-07 (11-23 is index 4 and excluded) → 21000. The normal step would
-  give 23100. Pain B: T = min(23100, 21000 × 70%) = **14700**. h = 0.
+- V_base(12-14): weeks 11-16, 11-30, 12-07 (11-23 is index 4 and excluded) → 21000. Step 7 condition (iv)
+  fails (pain), so the mode would be hold with T = 21000. Step C, pain B: T = min(21000, 21000 × 70%) =
+  **14700**. h = 0.
 - Long = min(floor500(14700 × 45%) = 6500, spike cap 11000, pain-B cap floor500(10000 × 80%) = 8000) =
   **6500**. Units 29 − 13 = 16 → Tue 4000, Thu 4000, both type **recovery**.
 - **Expected plan:** total 14500 (≤ 14700, below last week's 21000), no tempo or intervals, mode
   `pain_hold`, note R-PAIN-03.hold.
 - **Variant A (consecutive niggles):** the 12-08 run has pain 2 and the 12-10 run pain 3 (12-13 pain 0).
-  12-10 → **warning R-PAIN-02** (count 2). Level A: T = min(23100, 18900) = 18900. Long =
+  12-10 → **warning R-PAIN-02** (count 2). Level A: T = min(21000 (hold), 18900) = 18900. Long =
   min(floor500(8505) = 8500, floor500(B_plan 10000) = 10000) = 8500. Units 37 − 17 = 20 → Tue 5000,
   Thu 5000 (recovery). Total 18500.
 - **Variant H:** pain 5 on 12-10, then pain-free runs on 12-12 and 12-13 → cleared, but a ≥ 4 trigger is in
-  the window → level H → T = min(23100, 21000) = **21000** (no increase). Hard sessions are allowed.
+  the window → level H → step 7 gives hold (T = 21000), and level H keeps T = min(21000, 21000) =
+  **21000** (no increase). Hard sessions are allowed.
 
 **EX-09 Weekly jump >30% without any single-run spike.** H-A, then 12-07 8000, 12-08 8000, 12-09 8000,
 12-10 8000.
